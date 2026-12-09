@@ -1,10 +1,8 @@
-// ضع هنا بيانات مشروعك من Firebase:
-// Project settings ← General ← Your apps ← Web app ← SDK setup and configuration
 window.FIREBASE_CONFIG = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
-  messagingSenderId: "YOUR_SENDER_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyDpLnqA_raNZZ2xl1QEqLMJstbA1qAqpTM",
+  authDomain: "ahlam-stor.firebaseapp.com",
+  projectId: "ahlam-stor",
+  storageBucket: "ahlam-stor.firebasestorage.app",
+  messagingSenderId: "801828075896",
+  appId: "1:801828075896:web:bd64362a44b40588cc708d"
 };

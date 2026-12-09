@@ -1,11 +1,11 @@
 // غيّر رقم النسخة عند تحديث التطبيق لإجبار الجوال على تحميل الملفات الجديدة
 const CACHE = 'camp-v1';
-const FONTS = ['arabic', 'latin'].flatMap(s => [400, 600, 700, 800].map(w => `./fonts/cairo-${s}-${w}-normal.woff2`));
+const FONTS = ['arabic', 'latin'].flatMap(s => [400, 600, 700, 800].map(w => `./cairo-${s}-${w}-normal.woff2`));
 const ASSETS = ['./', './index.html', './style.css', './app.js', './config.js', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png', ...FONTS];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then(c => Promise.allSettled(ASSETS.map(a => c.add(a)))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {

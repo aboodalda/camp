@@ -1,5 +1,5 @@
 // غيّر رقم النسخة عند تحديث التطبيق لإجبار الجوال على تحميل الملفات الجديدة
-const CACHE = 'camp-v1';
+const CACHE = 'camp-v2';
 const FONTS = ['arabic', 'latin'].flatMap(s => [400, 600, 700, 800].map(w => `./cairo-${s}-${w}-normal.woff2`));
 const ASSETS = ['./', './index.html', './style.css', './app.js', './config.js', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png', ...FONTS];

@@ -206,3 +206,12 @@ h1{font-size:26px;line-height:34px;font-weight:800}
   .wide .mp .form{max-width:640px}
   .card.sel{border-color:var(--gold);background:#182A23}
 }
+
+/* ───── التصفية ───── */
+.filter-row{display:flex;align-items:center;gap:12px;min-height:48px}
+.btn.filter-btn{flex:none;width:auto;padding:0 18px;gap:8px}
+.fbadge{min-width:22px;height:22px;border-radius:11px;background:var(--gold);color:#0B1512;font-size:12px;line-height:22px;padding:0 6px;text-align:center}
+.res{flex:1;color:var(--mute);font-size:13px;line-height:20px}
+.btn-text.clr{width:auto;color:var(--gold);padding:0 6px;font-size:13px}
+.check{display:flex;align-items:center;gap:12px;min-height:44px;font-weight:600}
+.check input{width:22px;height:22px;accent-color:var(--gold)}

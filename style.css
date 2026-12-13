@@ -278,3 +278,20 @@ h1{font-size:26px;line-height:34px;font-weight:800}
 .imp-map summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--gold);font-weight:700}
 .imp-map .field{margin-top:10px}
 .btn[disabled]{opacity:.45;pointer-events:none}
+
+/* ───── الحسابات ───── */
+.auth{justify-content:flex-start;padding-top:48px}
+.authtabs{display:flex;gap:6px;padding:4px;border-radius:16px;background:var(--surf);border:1px solid var(--line);width:100%;max-width:340px}
+.authtabs button{flex:1;height:44px;border:0;border-radius:12px;background:transparent;color:var(--mute);font-weight:700;font-size:15px}
+.authtabs button.on{background:var(--gold);color:#0B1512}
+.or{display:flex;align-items:center;gap:12px;width:100%;max-width:340px;color:var(--dim);font-size:13px}
+.or:before,.or:after{content:"";flex:1;height:1px;background:rgba(255,255,255,.1)}
+.gbtn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%}
+.consent{display:flex;align-items:flex-start;gap:12px;padding:12px 14px;border-radius:16px;background:rgba(94,211,184,.08);border:1px solid rgba(94,211,184,.2);text-align:right;font-size:13px;line-height:22px;color:var(--mute)}
+.consent input{flex:none;width:22px;height:22px;margin-top:1px;accent-color:#5ED3B8}
+.consent a{color:var(--teal);font-weight:700}
+.campcard{width:100%;max-width:340px;padding:16px;border-radius:20px;background:var(--surf);border:1px solid var(--gline);display:flex;flex-direction:column;gap:10px;text-align:right}
+.campcard div{display:flex;justify-content:space-between;font-size:14px}.campcard span{color:var(--mute)}
+.policy{max-height:55dvh;overflow:auto;text-align:right;font-size:14px;line-height:24px;color:var(--mute)}
+.policy p{margin:0 0 10px}.policy b{color:var(--text)}
+.stat b.a{color:var(--amber)}

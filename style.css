@@ -267,3 +267,14 @@ h1{font-size:26px;line-height:34px;font-weight:800}
   .wide .mp .ringbox{width:120px;height:120px}.wide .mp .ringbox svg{width:120px;height:120px}
 }
 @media (prefers-reduced-motion:reduce){.ringc,.cb i{animation:none}}
+
+/* ───── الاستيراد ───── */
+.imp-body{display:flex;flex-direction:column;gap:12px}
+.imp-sum{display:flex;flex-wrap:wrap;gap:8px}
+.imp-sum .tag{height:28px;line-height:28px;padding:0 12px;font-size:13px}
+.tag.ok{background:rgba(94,211,184,.14);color:var(--teal)}
+.tag.dup{background:rgba(240,194,106,.14);color:var(--amber)}
+.imp-errs{margin:0;padding:12px 28px 12px 12px;border-radius:14px;background:rgba(255,138,128,.08);color:var(--red);font-size:13px;line-height:22px}
+.imp-map summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--gold);font-weight:700}
+.imp-map .field{margin-top:10px}
+.btn[disabled]{opacity:.45;pointer-events:none}

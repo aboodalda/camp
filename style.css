@@ -297,3 +297,42 @@ h1{font-size:26px;line-height:34px;font-weight:800}
 .stat b.a{color:var(--amber)}
 
 .tag.war{background:rgba(190,150,255,.14);color:#C9A9FF}
+
+/* ── QR: مسح وبطاقات ── */
+.search-row{display:flex;gap:10px;align-items:stretch}
+.search-row .search-link{flex:1;margin:0}
+.scan-btn{width:56px;flex:none;border-radius:16px;border:1px solid var(--line);background:var(--gold);color:#0B1512;display:grid;place-items:center}
+.scan-sm{width:auto;padding:0 14px}
+.warn-box{background:rgba(240,194,106,.1);border:1px solid rgba(240,194,106,.35);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:10px;color:var(--amber)}
+.cc-chip{display:inline-flex;align-items:center;gap:8px}
+.cc-chip i{width:14px;height:14px;border-radius:50%;background:var(--cc);display:inline-block}
+.scan-wrap{align-items:stretch;background:#050A08;z-index:80}
+.scan{width:100%;max-width:560px;display:flex;flex-direction:column;gap:12px;padding:14px;height:100%;overflow:auto}
+.scan-top{display:flex;justify-content:space-between;align-items:center;color:var(--text);font-size:18px}
+.scan-view{position:relative;border-radius:20px;overflow:hidden;background:#000;aspect-ratio:1/1;max-height:50vh;width:100%}
+.scan-view video{width:100%;height:100%;object-fit:cover}
+.scan-frame{position:absolute;inset:18%;border:3px solid var(--gold);border-radius:20px;box-shadow:0 0 0 999px rgba(0,0,0,.35);pointer-events:none}
+.scan-msg{position:absolute;left:0;right:0;bottom:10px;margin:0;text-align:center;color:#fff;font-size:14px;padding:0 14px;text-shadow:0 1px 4px #000}
+.scan-man{display:flex;gap:10px}
+.scan-man input{flex:1;height:48px;border-radius:14px;border:1px solid var(--line);background:var(--surf);color:var(--text);padding:0 14px;font-size:16px}
+.scan-man .btn{width:90px;height:48px}
+.sr{background:var(--surf);border:1px solid var(--line);border-top:6px solid var(--cc,#777);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:8px;color:var(--text)}
+.sr.bad{border-top-color:var(--red);gap:12px}
+.sr h3{margin:0;font-size:22px}
+.sr p{margin:0;color:var(--mute)}
+.sr-h{display:flex;justify-content:space-between;align-items:center}
+.sr-no{font-size:28px;font-weight:800;color:var(--cc)}
+.sr-st{font-size:13px;color:var(--mute)}
+.sr-btns{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+#print-root{display:none}
+@media print{
+  @page{size:A4;margin:8mm}
+  body.printing > *:not(#print-root){display:none!important}
+  body.printing{background:#fff!important}
+  body.printing #print-root{display:grid;grid-template-columns:repeat(2,1fr);gap:6mm;direction:rtl}
+  .idc{-webkit-print-color-adjust:exact;print-color-adjust:exact;break-inside:avoid;border:2px solid var(--cc);border-radius:5mm;overflow:hidden;height:62mm;display:grid;grid-template-columns:1fr 38mm;grid-template-rows:auto 1fr;background:#fff;color:#111;font-family:Cairo,sans-serif}
+  .idc-top{grid-column:1/-1;background:var(--cc);color:#fff;text-align:center;font-weight:800;font-size:15pt;padding:2mm 3mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .idc-qr{padding:4mm;display:grid;place-items:center}
+  .idc-qr svg{width:32mm;height:32mm;display:block}
+  .idc-no{display:grid;place-items:center;font-size:46pt;font-weight:800;color:var(--cc);line-height:1}
+}

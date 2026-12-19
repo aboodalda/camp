@@ -1,7 +1,7 @@
 // غيّر رقم النسخة عند تحديث التطبيق لإجبار الجوال على تحميل الملفات الجديدة
-const CACHE = 'camp-v7';
+const CACHE = 'camp-v8';
 const FONTS = ['arabic', 'latin'].flatMap(s => [400, 600, 700, 800].map(w => `./cairo-${s}-${w}-normal.woff2`));
-const ASSETS = ['./', './index.html', './style.css', './app.js', './xlsx.js', './config.js', './manifest.webmanifest',
+const ASSETS = ['./', './index.html', './style.css', './app.js', './xlsx.js', './jsqr.js', './config.js', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png', ...FONTS];
 
 self.addEventListener('install', e => {

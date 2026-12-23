@@ -336,3 +336,11 @@ h1{font-size:26px;line-height:34px;font-weight:800}
   .idc-qr svg{width:32mm;height:32mm;display:block}
   .idc-no{display:grid;place-items:center;font-size:46pt;font-weight:800;color:var(--cc);line-height:1}
 }
+
+/* كشف الاستلام */
+.ds-count{text-align:center;padding:16px;border-radius:20px;background:var(--surf);border:1px solid var(--gline)}
+.ds-count b{font-size:24px;color:var(--gold)}
+.ds-rows{display:flex;flex-direction:column;gap:10px}
+.ds-rows .meta{flex:1;min-width:0;display:flex;flex-direction:column}
+.ds-mark{flex:none;height:44px;min-width:88px;border-radius:14px;border:1px solid var(--gold);background:transparent;color:var(--gold);font-weight:800}
+.ds-mark.on{background:var(--teal);border-color:var(--teal);color:#0B1512}
